@@ -1,7 +1,7 @@
 /* Network-first with cache fallback: always fresh when online,
    full app shell available offline at the gym. */
-const CACHE = "gym-app-v34-week48";
-const ASSETS = ["./", "index.html", "style.css", "app.js", "github.js", "plans/week-48.js?v=48a", "manifest.json"];
+const CACHE = "gym-app-v35-week49";
+const ASSETS = ["./", "index.html", "style.css", "app.js", "github.js", "plans/week-49.js?v=49a", "manifest.json"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
